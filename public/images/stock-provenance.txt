@@ -1,0 +1,22 @@
+﻿HIPANAW illustrative stock placeholders
+Downloaded: 2026-10-05
+These are replaceable illustrative stock photos from Unsplash. They are not photos of the named demo properties, destinations, providers, vehicles, or experiences.
+Replace with approved destination and provider assets before launch.
+
+ranch.jpg: https://images.unsplash.com/photo-1472396961693-142e6e269027?auto=format&fit=crop&w=1000&q=80
+lake.jpg: https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&fit=crop&w=1000&q=80
+forest.jpg: https://images.unsplash.com/photo-1448375240586-882707db888b?auto=format&fit=crop&w=1000&q=80
+mountain.jpg: https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=1000&q=80
+cabin.jpg: https://images.unsplash.com/photo-1449158743715-0a90ebb6d2d8?auto=format&fit=crop&w=1000&q=80
+room.jpg: https://images.unsplash.com/photo-1611892440504-42a792e24d32?auto=format&fit=crop&w=1000&q=80
+resort.jpg: https://images.unsplash.com/photo-1571896349842-33c89424de2d?auto=format&fit=crop&w=1000&q=80
+home.jpg: https://images.unsplash.com/photo-1449844908441-8829872d2607?auto=format&fit=crop&w=1000&q=80
+suv.jpg: https://images.unsplash.com/photo-1519641471654-76ce0107ad1b?auto=format&fit=crop&w=1000&q=80
+sedan.jpg: https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&w=1000&q=80
+motorcycle.jpg: https://images.unsplash.com/photo-1558981806-ec527fa84c39?auto=format&fit=crop&w=1000&q=80
+camping.jpg: https://images.unsplash.com/photo-1478131143081-fd1d858f0fd5?auto=format&fit=crop&w=1000&q=80
+hiking.jpg: https://images.unsplash.com/photo-1551632811-561732d1e306?auto=format&fit=crop&w=1000&q=80
+coffee.jpg: https://images.unsplash.com/photo-1447933601403-0c6688de566e?auto=format&fit=crop&w=1000&q=80
+
+Download result: 13 JPEG files downloaded and JPEG magic bytes verified.
+camping.jpg was not downloaded: original stock URL returned HTTP 404 on both attempts. Use a verified existing placeholder or approved replacement.

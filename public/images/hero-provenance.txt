@@ -1,0 +1,11 @@
+HIPANAW hero imagery provenance
+
+File: bukidnon-hero.png
+Created: 2026-10-05
+Method: OpenAI built-in image_gen tool; original generated image, no reference photographs supplied.
+Purpose: Safe placeholder editorial landscape for the HIPANAW website prototype.
+Location: Bukidnon-inspired scenery; generated imagery is illustrative and does not document a specific real location.
+Inspection: Wide landscape with naturally shaded left foreground, brighter green hills to the right, layered mountain ridges and morning mist. No text, logos, buildings, vehicles, or people visible.
+
+Final prompt:
+Use case: photorealistic-natural. Asset type: original wide landscape photograph placeholder for HIPANAW travel website hero. Primary request: Bukidnon-inspired rolling green pastoral hills and lush tropical highlands of Mindanao, Philippines, with layered faint blue-green mountain ridges in the distance. Style: premium editorial travel photography, beautifully natural, realistic subtle texture and atmospheric depth, not fantasy. Composition: wide 16:9 panoramic landscape viewed from a gently elevated hillside, rolling ridgelines flowing toward the right, quiet naturally shaded left third for an eventual white website headline overlay, brighter layered hills on the right, low pale mist in distant valleys, soft blue-grey morning sky in upper quarter. Lighting: gentle early morning sunlight from right, serene and welcoming. Colors: rich natural forest green and fresh grass green with warm muted sunlit highlights. Constraints: landscape only; no words, letters, graphics, logos, watermarks, buildings, people, vehicles or UI. Do not put any website text into the image.

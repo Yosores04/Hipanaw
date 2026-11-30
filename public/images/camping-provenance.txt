@@ -1,0 +1,10 @@
+HIPANAW camping imagery provenance
+
+File: camping.png
+Created: 2026-10-05
+Method: OpenAI built-in image_gen; original generated image without reference photographs.
+Purpose: Illustrative placeholder replacing the unavailable Unsplash camping asset. This is not a photograph of a named real campsite or provider.
+Inspection: Wide landscape showing a beige canvas tent and warm lantern in a pine clearing at twilight. Layered highland ridges visible. No people, words, logos or watermarks visible.
+
+Final prompt:
+Use case: photorealistic-natural. Asset type: original wide landscape stock-style placeholder for a Philippine highland travel website. Primary request: one small warm beige canvas camping tent in a peaceful Philippine highland pine clearing at twilight, with a warm glowing lantern beside the entrance. Scene: soft green grass, tall slender tropical highland pine trees, faint layered hills visible through the trees. Style: serene premium editorial travel photography, natural and believable textures, realistic scale. Composition: wide 16:9 landscape photograph, tent slightly off-center with inviting space around it and depth through the tree trunks. Lighting: gentle blue hour dusk balanced by warm amber lantern glow. Constraints: no people, words, lettering, logos, watermarks, vehicles, buildings, or graphics. This is illustrative generated imagery, not documentation of a real campsite.
