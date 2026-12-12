@@ -79,16 +79,19 @@ export function Photo({
   className?: string;
   priority?: boolean;
 }) {
+  const basePath = process.env.NEXT_PUBLIC_PAGES_BASE_PATH ?? '';
+  const imageSrc = src.startsWith('/') && !src.startsWith('//') ? `${basePath}${src}` : src;
+  const fallbackSrc = `${basePath}/images/bukidnon-hero.png`;
+
   return (
     <img
       className={`photo ${className}`}
-      src={src}
+      src={imageSrc}
       alt={alt}
       loading={priority ? 'eager' : 'lazy'}
       fetchPriority={priority ? 'high' : 'auto'}
       onError={(e) => {
-        if (!e.currentTarget.src.endsWith('/images/bukidnon-hero.png'))
-          e.currentTarget.src = '/images/bukidnon-hero.png';
+        if (e.currentTarget.getAttribute('src') !== fallbackSrc) e.currentTarget.src = fallbackSrc;
       }}
     />
   );

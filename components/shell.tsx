@@ -33,7 +33,7 @@ const nav = [
   ['About', '/about'],
 ];
 export function Shell({ children }: { children: ReactNode }) {
-  const path = usePathname();
+  const path = usePathname().replace(/\/$/, '') || '/';
   const router = useRouter();
   const { state } = useStore();
   const [search, setSearch] = useState(false);

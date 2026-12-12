@@ -24,6 +24,10 @@ npm start
 
 The lockfile pins the installed dependency versions. No environment variables, API keys, accounts, or paid services are required. Once installed, fonts, illustrations, and stock placeholders are served locally.
 
+## GitHub Pages preview
+
+The [GitHub Pages workflow](.github/workflows/deploy-pages.yml) publishes the prototype to [yosores04.github.io/Hipanaw](https://yosores04.github.io/Hipanaw/) on pushes to `main`. Set the repository's Pages source to **GitHub Actions** to enable deployment. The workflow gets the URL path from GitHub Pages and builds the static files into `out/`.
+
 ## Try the complete journey
 
 1. Open Explore and choose Communal Ranch.
